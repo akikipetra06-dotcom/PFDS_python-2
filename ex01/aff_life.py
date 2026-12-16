@@ -15,7 +15,7 @@ def main():
         life_expectancy = leb_data.drop(columns=["country"]).values.flatten()
         plt.plot(years, life_expectancy)
         plt.title("Lebanon Life expectancy Projections")
-        plt.xlabel("Years")
+        plt.xlabel("Year")
         plt.ylabel("Life expectancy")
         plt.xticks(range(1800, 2101, 40))
         plt.show()
