@@ -30,11 +30,10 @@ def main():
         ).dropna()
         merged["1900_data_file"] = merged["1900_data_file"].apply(parse_value)
         plt.scatter(merged["1900_data_file"],
-                    merged["1900_data_file2"], label="1900")
+                    merged["1900_data_file2"])
         plt.title("1900")
         plt.xlabel("Gross domestic product")
         plt.ylabel("Life Expectancy")
-        plt.legend(loc="lower right")
         plt.xscale("log")
         plt.xticks([300, 1000, 10000], ["300", "1k", "10k"])
         plt.yticks(range(20, 55, 5))
