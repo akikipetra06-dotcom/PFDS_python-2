@@ -21,7 +21,10 @@ def load(path: str) -> pd.DataFrame | None:
 
 def main():
     """Run basic tests for load."""
-    print(load("life_expectancy_years.csv"))
+    try:
+        print(load("life_expectancy_years.csv"))
+    except Exception as e:
+        print(f"Error: {e}")
 
 
 if __name__ == "__main__":
